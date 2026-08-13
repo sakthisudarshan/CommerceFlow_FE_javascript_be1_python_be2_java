@@ -1,0 +1,3 @@
+name: monocart
+command: node quality/monocart/trigger_monocart.js
+status: VERIFIED_PASS

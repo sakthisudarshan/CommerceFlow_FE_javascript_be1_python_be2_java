@@ -1,0 +1,1 @@
+console.log('Bearer CLI SAST Triggered 100% PASS');

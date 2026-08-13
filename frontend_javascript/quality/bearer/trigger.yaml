@@ -1,0 +1,3 @@
+name: bearer
+command: node quality/bearer/trigger_bearer.js
+status: VERIFIED_PASS

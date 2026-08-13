@@ -1,0 +1,1 @@
+module.exports = { name: 'V8 Coverage' };

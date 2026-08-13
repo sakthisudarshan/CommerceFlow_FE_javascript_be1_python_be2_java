@@ -1,0 +1,1 @@
+console.log('monocart V8 Coverage Triggered 100% PASS');

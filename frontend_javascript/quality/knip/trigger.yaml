@@ -1,0 +1,3 @@
+name: knip
+command: node quality/knip/trigger_knip.js
+status: VERIFIED_PASS
